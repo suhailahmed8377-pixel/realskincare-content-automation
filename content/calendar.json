@@ -1,0 +1,51 @@
+[
+  {
+    "day": "Monday",
+    "format": "reel",
+    "topic": "3 signs your cleanser may be too harsh",
+    "hook": "Is your cleanser doing too much?",
+    "caption": "Clean should not mean tight or stripped. Pause after cleansing and notice how your skin feels. Patch test new products and consult a dermatologist for persistent irritation."
+  },
+  {
+    "day": "Tuesday",
+    "format": "carousel",
+    "topic": "Skin barrier basics",
+    "hook": "A simple skin barrier checklist",
+    "caption": "Gentle cleansing, consistent moisturising, and daily broad-spectrum sunscreen can support everyday skin comfort."
+  },
+  {
+    "day": "Wednesday",
+    "format": "story",
+    "topic": "Ingredient myth",
+    "hook": "Natural does not always mean gentle",
+    "caption": "Plant extracts can still irritate sensitive skin. Patch test and introduce one product at a time."
+  },
+  {
+    "day": "Thursday",
+    "format": "reel",
+    "topic": "Morning routine in 30 seconds",
+    "hook": "Your low-effort AM routine",
+    "caption": "Cleanse or rinse, moisturise as needed, then apply broad-spectrum sunscreen. Use products that suit your skin and follow label directions."
+  },
+  {
+    "day": "Friday",
+    "format": "carousel",
+    "topic": "How to introduce actives",
+    "hook": "Add one active at a time",
+    "caption": "Start slowly, patch test, and avoid stacking multiple strong products. Stop use and seek professional advice for persistent irritation."
+  },
+  {
+    "day": "Saturday",
+    "format": "story",
+    "topic": "Weekly skin check",
+    "hook": "How did your skin feel this week?",
+    "caption": "Note comfort, dryness, redness, and reactions. Small observations make routine changes easier."
+  },
+  {
+    "day": "Sunday",
+    "format": "reel",
+    "topic": "Sunscreen reapplication",
+    "hook": "Check your sunscreen habit",
+    "caption": "Apply enough sunscreen and reapply as directed, especially outdoors. Seek shade and protective clothing when appropriate."
+  }
+]

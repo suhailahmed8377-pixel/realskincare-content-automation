@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920">
+  <rect width="100%" height="100%" fill="#F7F1E8"/>
+  <circle cx="930" cy="250" r="120" fill="#D8A7A7"/>
+  <circle cx="210" cy="1790" r="125" fill="#789A82"/>
+  <text x="70" y="80" fill="#242424" font-family="Arial" font-size="34">@realskincare.in</text>
+  <text x="70" y="560" fill="#242424" font-family="Arial" font-size="68" font-weight="700"><tspan x="70" dy="0">Is your cleanser doing</tspan><tspan x="70" dy="82">too much?</tspan></text>
+  <text x="70" y="804" fill="#242424" font-family="Arial" font-size="40"><tspan x="70" dy="0">Clean should not mean tight</tspan><tspan x="70" dy="50">or stripped. Pause after</tspan><tspan x="70" dy="50">cleansing and notice how</tspan><tspan x="70" dy="50">your skin feels. Patch test</tspan><tspan x="70" dy="50">new products and consult a</tspan><tspan x="70" dy="50">dermatologist for persistent</tspan><tspan x="70" dy="50">irritation.</tspan></text>
+</svg>
