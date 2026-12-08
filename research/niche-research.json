@@ -1,0 +1,93 @@
+{
+  "generatedAt": "2026-12-08T09:32:00.130Z",
+  "articles": [
+    {
+      "topic": "barrier",
+      "pmid": "37717558",
+      "title": "The Skin Barrier and Moisturization: Function, Disruption, and Mechanisms of Repair.",
+      "journal": "Skin pharmacology and physiology",
+      "published": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37717558/"
+    },
+    {
+      "topic": "barrier",
+      "pmid": "33462753",
+      "title": "Skin barrier dysfunction and filaggrin.",
+      "journal": "Archives of pharmacal research",
+      "published": "2021 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33462753/"
+    },
+    {
+      "topic": "barrier",
+      "pmid": "39912256",
+      "title": "Ceramides and Skin Health: New Insights.",
+      "journal": "Experimental dermatology",
+      "published": "2025 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39912256/"
+    },
+    {
+      "topic": "sunscreen",
+      "pmid": "32633165",
+      "title": "Dispelling myths about sunscreen.",
+      "journal": "The Journal of dermatological treatment",
+      "published": "2022 Mar",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32633165/"
+    },
+    {
+      "topic": "pigmentation",
+      "pmid": "38924160",
+      "title": "Photoprotection: Current developments and controversies.",
+      "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
+      "published": "2024 Jul",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38924160/"
+    },
+    {
+      "topic": "pigmentation",
+      "pmid": "33764577",
+      "title": "Photoprotection according to skin phototype and dermatoses: practical recommendations from an expert panel.",
+      "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
+      "published": "2021 Jul",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33764577/"
+    },
+    {
+      "topic": "sunscreen",
+      "pmid": "38777185",
+      "title": "Sunscreens part 2: Regulation and safety.",
+      "journal": "Journal of the American Academy of Dermatology",
+      "published": "2025 Apr",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38777185/"
+    },
+    {
+      "topic": "pigmentation",
+      "pmid": "38099013",
+      "title": "Topical and Systemic Therapies in Melasma: A Systematic Review.",
+      "journal": "Indian dermatology online journal",
+      "published": "2023 Nov-Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38099013/"
+    },
+    {
+      "topic": "pigmentation",
+      "pmid": "35229368",
+      "title": "Melasma: The need for tailored photoprotection to improve clinical outcomes.",
+      "journal": "Photodermatology, photoimmunology & photomedicine",
+      "published": "2022 Nov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35229368/"
+    },
+    {
+      "topic": "pigmentation",
+      "pmid": "32335182",
+      "title": "Photoprotection beyond ultraviolet radiation: A review of tinted sunscreens.",
+      "journal": "Journal of the American Academy of Dermatology",
+      "published": "2021 May",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32335182/"
+    },
+    {
+      "topic": "sensitive-skin",
+      "pmid": "39551973",
+      "title": "One Acne™: A holistic management approach to improve overall skin quality and treatment outcomes in acne with or without sensitive skin.",
+      "journal": "International journal of dermatology",
+      "published": "2025 Apr",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39551973/"
+    }
+  ]
+}

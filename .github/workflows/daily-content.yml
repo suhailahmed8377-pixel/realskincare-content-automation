@@ -1,4 +1,4 @@
-name: Generate and publish daily RealSkinCare content
+name: Prepare daily RealSkinCare Canva content
 
 on:
   workflow_dispatch:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  publish:
+  prepare:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -18,23 +18,13 @@ jobs:
         with:
           node-version: 20
 
-      - name: Install FFmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Research skincare topics and build Canva batch
+        run: npm run daily
 
-      - name: Generate drafts
-        run: npm run generate
-
-      - name: Commit generated assets
+      - name: Save daily research and Canva batch
         run: |
           git config user.name "github-actions"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add output content
-          git diff --cached --quiet || git commit -m "Generate daily content drafts"
+          git add research canva/daily-batch.csv canva/daily-batch.json
+          git diff --cached --quiet || git commit -m "Prepare daily skincare content batch"
           git push
-
-      - name: Publish today's content
-        if: github.event_name != 'workflow_dispatch'
-        env:
-          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
-          INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
-        run: node src/publish-today.js
