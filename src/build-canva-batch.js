@@ -63,15 +63,6 @@ const campaigns = [
     researchTopic: "barrier",
   },
   {
-    topic: "Your routine, your climate",
-    hook: "Give your routine a useful bit of context.",
-    insight: "The app profile includes climate choices such as humid coastal, dry heat, hard water, and moderate.",
-    prompt: "Which climate label best describes where you are?",
-    action: "Use the profile to organise your context; it does not prescribe a treatment.",
-    appAction: "Select a climate option in your skin profile, then log your own AM/PM steps.",
-    question: "Which climate-specific guide would you like to read?",
-  },
-  {
     topic: "Explore RealSkinCare guides",
     hook: "Learn first. Choose what fits you.",
     insight: "The website links Indian skincare guides; the Android app separately tracks steps you choose.",
@@ -79,6 +70,23 @@ const campaigns = [
     action: "Read a guide, then discuss persistent or medical concerns with a qualified professional.",
     appAction: "Open the app's linked guides or add your own routine steps to the tracker.",
     question: "Tell us which guide you want us to research next.",
+  },
+  {
+    topic: "Three steps, one daily ritual",
+    hook: "Cleanse. Treat. Defend.",
+    insight: "RÉAL presents a three-step daily regimen on its website.",
+    prompt: "Which part of your routine do you want to make more consistent?",
+    action: "Follow product labels and choose a routine that suits your needs.",
+    appAction: "Add the AM or PM steps you choose to your RealSkinCare tracker.",
+    question: "Want to see all three steps together?",
+    carouselSlides: [
+      "THE DAILY RITUAL\nCleanse. Treat. Defend.",
+      "01 / CLEANSE\nVelvet Saffron Cleanser\nPampore Saffron + PHA 4%",
+      "02 / TREAT\nObsidian Nectar Serum\nBakuchiol 1.5% + Niacinamide 5%",
+      "03 / DEFEND\nSurya Gold Barrier Fluid\nSPF 50 PA++++ Invisible Veil",
+      "Make the ritual yours.\nTrack your AM / PM steps in the RealSkinCare app.\nrealskincare.in",
+    ],
+    productSource: "Product names and listed actives are transcribed from https://realskincare.in/",
   },
 ];
 
@@ -206,15 +214,17 @@ const posts = [
     topic: `${campaign.topic} · five-slide explainer`,
     hook: campaign.hook,
     slides: [
+      ...(campaign.carouselSlides || [
       campaign.topic,
-      campaign.insight,
-      "Notice your own routine and how it feels over time.",
+      "Record the skin type and climate choices that fit your own situation.",
+      "The app includes Humid Coastal, Dry Heat, Hard Water, and Moderate.",
       campaign.action,
-      `Save this guide · ${website}`,
+      `Set up your profile · ${app}`,
+      ]),
     ],
-    caption: `${campaign.insight} Educational content only; it is not a diagnosis or personalised treatment plan.`,
+    caption: `${campaign.insight} Product information is from the brand website; follow product labels for directions.`,
     researchTopic: campaign.researchTopic,
-    source: campaign.researchTopic ? undefined : `Verified app features: ${appSource}`,
+    source: campaign.productSource || (campaign.researchTopic ? undefined : `Verified app features: ${appSource}`),
   }),
   makeRow("Post", {
     topic: `${campaign.topic} · simple checklist`,
